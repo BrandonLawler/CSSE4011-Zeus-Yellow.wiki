@@ -14,6 +14,11 @@ This will be accomplished by taking the acceleration and gyroscope measurements 
 
 # System Overview
 
+## Zephyr Hardware Environment
+
+
+## Python Computer Program
+
 
 # Sensor Integration
 
