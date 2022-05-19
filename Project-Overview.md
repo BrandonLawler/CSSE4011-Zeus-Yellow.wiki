@@ -7,12 +7,14 @@ Within this project a real-time activity classification solution will be designe
 This will be accomplished by taking the acceleration and gyroscope measurements from the Thingy52, transmitting the data to a base station connected to a computer based program will apply machine learning to classify the detected activity. Within this project, the device will be tested when attached to the thigh of the user, this is to simulate a phone being placed within pants pocket.
 
 # Key Performance Indicators
+To ensure that the project is completed in an acceptable state, key performance indicators will be created which will identify the required goals to be accomplished throughout the project.
 
 ## KPI1 - NAME REQUIRED
 ...
 
 
 # System Overview
+
 
 ## Zephyr Hardware Environment
 
