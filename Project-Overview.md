@@ -1,1 +1,22 @@
-Welcome to the CSSE4011-Zeus-Yellow wiki!
+# Scenario
+
+
+# Description
+
+
+# Key Performance Indicators
+
+## KPI1 - NAME REQUIRED
+...
+
+
+# System Overview
+
+
+# Sensor Integration
+
+
+# Wireless Network Communication
+
+
+# Algorithm Schemes
