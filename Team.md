@@ -1,1 +1,18 @@
-Team to be done
+Meet the team of two behind this amazing project. Both members are current students enrolled in Bachelor of Engineering (honours) and completing the course CSSE4011 at which this project is attributed.
+
+# Chun-Wei (James) Tang - 45183388
+The role of Chun-Wei is to develop the zephyr infrastructure implementing the C Programming language to develop the Base and Mobile node required in order to complete the project. The development of these devices includes:
+* Construction of Bluetooth Communication Network
+* Reading and Aggregation of Sensor Data
+* Serial Communication from Base Station to PC Program
+* Data Formatting
+
+Furthermore, Chun-Wei completed Python based programming in building an implementation of KNN Machine Learning Algorithm and Serial communication in consort with Brandon
+
+# Brandon Lawler - 45310184
+The role of Brandon is the development of the PC based program which will be constructed using the Python programming language. Completing the PC program will include
+* Implementation of Serial Communication 
+* Assisting with KNN algorithm construction - consort with James
+* Construction of Online Dashboard and Communication with Dashboard
+* Graphical User Interface Creation
+* Applying Inter-module communication and Multiprocessing
