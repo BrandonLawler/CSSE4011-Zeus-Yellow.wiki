@@ -31,6 +31,9 @@ The system being produced consists of two major area; first the Zephyr code func
 
 ## Zephyr Hardware Environment
 
+The standard Zephyr libraries for Bluetooth low energy (BLE) connection and IMU sensing units such as the accelerometer and gyroscope on Nordic Thing:52 are used for obtaining the sensor data and transmitting them to the PC for processing by the Python programs using ML/AI algorithms. The base node nRF52840 USB dongle adopts a Zephyr multi-threaded design: (1) the BLE base-entry thread to delay start by waiting for USB to be ready and (2) the console thread to read BLE buffers and print them to USB console.
+
+![BlockDiagram](https://user-images.githubusercontent.com/47955888/169449158-e6ac8111-b427-4147-b45d-ddb6212cbc98.png)
 
 ## Python Computer Program
 The computer based program will be implemented using the Python software language, for its ability to quickly process and format data. As well for the wide range of constructed libraries allowing for a wide range of required functionality.
@@ -49,15 +52,23 @@ This program will also be utilizing multiprocessing to ensure that no delays in 
 
 ![CSSE4011-Project](https://user-images.githubusercontent.com/47955888/169426038-e11b50c9-224e-4a85-b67e-83e3c2ddd3e5.png)
 
-
 # Sensor Integration
-Within this project the sensors being used are the accelerometer and gyroscope, which are natively installed within the Thingy52. These sensors have been chosen as the acceleration and relative rotation of the device are the only data pieces necessary to complete this task.
-Therefore, throughout the project only two sensors are being utilized for the classification identification.
+To collect the physical activity data, the Nordic Thingy:52 is being used which is built on a Bluetooth 5-ready nRF52832 SoC and embeds a 9-axis IMU accelerometer (aX, aY, aZ), gyroscope (gX, gY, gZ) and compass (mX, mY, mZ). After performing the experiment and data analysis, It was decided to use aX, aY, aZ and gX as the activity features because the Thingy:52 is attached to one knee and only gX is needed from the gyroscope when raising the foot and the value of gX will change accordingly. The compass data are not used because the activity can be towards any orientation.
 
 # Wireless Network Communication
+Within this project there is minimal requirements for multiple Bluetooth communication, with the only Bluetooth connection required being between the mobile node (Thingy52) and the base node. Following this all remaining communication is completed using serial or over internet connection.
+
+The full model of the Bluetooth infrastructure shown here.
 
 ![bt drawio](https://user-images.githubusercontent.com/47955888/169447220-9d27d421-6131-4826-97fd-53c764fc6bc4.png)
 
+Furthermore, the environment working diagram can be shown as below, with the separate processes within the Zephyr environment completing all the required communication in simple flow functions.
+
+![bluetooth-infrastructure](https://user-images.githubusercontent.com/47955888/169447697-8b1d7445-53e0-4990-aaf6-e0506a2a325f.png)
+
+This infrastructure will be used to send packet data over the Bluetooth infrastructure and between all devices being used within the project. To this end the following packet formatting is being implemented throughout the devices.
+
+![Bluetooth-packets](https://user-images.githubusercontent.com/47955888/169448882-7f4ae0b0-e3fe-46e0-aff1-bc7b809395b1.png)
 
 # Algorithm Schemes
 Implemented within the project, the K-Nearest Neighbors machine learning algorithm is used to complete the activity identification. This has been chosen as the KNN algorithm is primary used for classification within a set range of range and classifications which are provided during initial training. Therefore the KNN algorithm is best suited for completing the activity classification.
