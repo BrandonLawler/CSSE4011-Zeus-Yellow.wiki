@@ -17,7 +17,13 @@ This high accuracy will be when being used in a real-life scenario, including ra
 ## KPI2 - Reliable Bluetooth Communication and Minimal Data Loss
 As the data is being transmitted over Bluetooth there is an important requirement for the communication network to be highly reliable and decrease the loss of data when rapid movement is occurring during testing of the project implementation. 
 
-## KPI3 - 
+## KPI3 - Built Dashboard Infrastructure With Stored Training Data
+
+
+## KPI4 - Computer Based Graphical Interface
+
+
+## KPI5 - 
 
 
 # System Overview
