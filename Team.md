@@ -16,3 +16,4 @@ The role of Brandon is the development of the PC based program which will be con
 * Construction of Online Dashboard and Communication with Dashboard
 * Graphical User Interface Creation
 * Applying Inter-module communication and Multiprocessing
+* Construction of the Github infrastructure and deployment of WIKI
