@@ -26,4 +26,9 @@ The role of Brandon is the development of the PC based program which will be con
 
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/47955888/169452942-1feee072-a215-4156-a9d0-347db6c7b599.png)
 
+![ezgif com-gif-maker (1)](https://user-images.githubusercontent.com/47955888/169457241-36816dc6-2b52-425b-82ee-7ce201495e68.png)
+
+![potato](https://user-images.githubusercontent.com/47955888/169457250-c282faf5-8b3c-4fb1-82ed-2079dd53d48e.jpeg)
+
+![marvel](https://user-images.githubusercontent.com/47955888/169457940-99bda2a7-798c-484e-9747-c26cfac61d8c.jpg)
 
