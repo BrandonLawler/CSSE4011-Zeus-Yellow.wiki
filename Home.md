@@ -5,4 +5,6 @@ This project consists of the construction of an activity monitoring and classifi
 
 The team members involved in this project include:
     Brandon Lawler - 45310184
-    Chun-Wei (James) 
+    Chun-Wei (James) Tang - 45183388
+
+For more information please read the project outline
