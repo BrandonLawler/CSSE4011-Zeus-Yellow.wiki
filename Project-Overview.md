@@ -21,10 +21,10 @@ As the data is being transmitted over Bluetooth there is an important requiremen
 An influx dashboard will be designed and implemented to store both the live data and the training data generated throughout the use of the project device. This is important as it allows for both the development team and any users to have a live-data visualizer which can assist in the debugging and training process, as well for understanding the functionality of how the project functions. This also allows to show the range of values expected for each of the separate activity categories.
 
 ## KPI4 - Computer Based Graphical Interface
+A graphical interface will be constructed to allow for users to have direct access in monitoring the constructed system. This will allow the users to quickly see the activity which is being completed as well as the data which directly corelates to this prediction.
 
-
-## KPI5 - 
-
+## KPI5 - Activity Transition and Error Detection
+During the implementation of this project there is an expected error in the predictions generated through the KNN Machine Learning. In order to successfully deploy the final project it would be required for a transition between the activities to be known, such that when an error does occur the system will automatically decline this peace of data
 
 # System Overview
 The system being produced consists of two major area; first the Zephyr code functionality which allows for the programming of the base and mobile node which will be collecting data. As well as the computer program which will be used to receive the data and complete the analysis to classify an activity from this data.
@@ -55,6 +55,8 @@ Within this project the sensors being used are the accelerometer and gyroscope, 
 Therefore, throughout the project only two sensors are being utilized for the classification identification.
 
 # Wireless Network Communication
+
+![bt drawio](https://user-images.githubusercontent.com/47955888/169447220-9d27d421-6131-4826-97fd-53c764fc6bc4.png)
 
 
 # Algorithm Schemes
