@@ -17,3 +17,13 @@ The role of Brandon is the development of the PC based program which will be con
 * Graphical User Interface Creation
 * Applying Inter-module communication and Multiprocessing
 * Construction of the Github infrastructure and deployment of WIKI
+
+# Team Photoshopshoot
+
+![708114](https://user-images.githubusercontent.com/47955888/169452799-a8bf2586-3c4c-4a9f-a16f-1f226c110217.jpg)
+
+![900075](https://user-images.githubusercontent.com/47955888/169452813-ede8f97e-9f53-4d01-b332-704b7e0a02b9.png)
+
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/47955888/169452942-1feee072-a215-4156-a9d0-347db6c7b599.png)
+
+
