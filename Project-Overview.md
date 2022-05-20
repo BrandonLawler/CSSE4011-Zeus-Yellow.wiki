@@ -18,7 +18,7 @@ This high accuracy will be when being used in a real-life scenario, including ra
 As the data is being transmitted over Bluetooth there is an important requirement for the communication network to be highly reliable and decrease the loss of data when rapid movement is occurring during testing of the project implementation. 
 
 ## KPI3 - Built Dashboard Infrastructure With Stored Training Data
-
+An influx dashboard will be designed and implemented to store both the live data and the training data generated throughout the use of the project device. This is important as it allows for both the development team and any users to have a live-data visualizer which can assist in the debugging and training process, as well for understanding the functionality of how the project functions. This also allows to show the range of values expected for each of the separate activity categories.
 
 ## KPI4 - Computer Based Graphical Interface
 
