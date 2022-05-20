@@ -9,21 +9,44 @@ This will be accomplished by taking the acceleration and gyroscope measurements 
 # Key Performance Indicators
 To ensure that the project is completed in an acceptable state, key performance indicators will be created which will identify the required goals to be accomplished throughout the project.
 
-## KPI1 - NAME REQUIRED
-...
+## KPI1 - KNN Algorithm Accuracy of 90% 
+Ensuring that the KNN algorithm accurately classifies the activity from the received data is the most important indicator within the project. Therefore, in order to accomplish the project to completion it is expected to receive a 90% accuracy rate through the KNN classification in a continuous live tested environment.
+
+This high accuracy will be when being used in a real-life scenario, including rapid changing between sitting, standing, walking and running. Moreover, a high accuracy within an imperfect environment.
+
+## KPI2 - Reliable Bluetooth Communication and Minimal Data Loss
+As the data is being transmitted over Bluetooth there is an important requirement for the communication network to be highly reliable and decrease the loss of data when rapid movement is occurring during testing of the project implementation. 
+
+## KPI3 - 
 
 
 # System Overview
-
+The system being produced consists of two major area; first the Zephyr code functionality which allows for the programming of the base and mobile node which will be collecting data. As well as the computer program which will be used to receive the data and complete the analysis to classify an activity from this data.
 
 ## Zephyr Hardware Environment
 
 
 ## Python Computer Program
+The computer based program will be implemented using the Python software language, for its ability to quickly process and format data. As well for the wide range of constructed libraries allowing for a wide range of required functionality.
+
+Within the computer program the main sections which will be implemented are:
+1. Serial Communication Interface
+This interface will be used to complete UART communication with the base node in order to receive the movement data from the Thingy52. Implemented the pyserial library to effectively communication with the base node.
+2. Graphical User Interface
+A graphical interface to allow for simple interaction for the device user so that the device can be used easily and results from KNN predictions can be visually outputted for the user.
+3. Influx Interface
+The cloud based dashboard will be constructed using the InfluxDB platform. Therefore the python program is required to upload all received data to the online data bucket for displaying on the dashboard. 
+4. KNN Machine Learning 
+The K-Nearest Neighbor deployment on the device will allow for the program to make interpretive predictions to the current state of the user. Determining whether they are; sitting, standing walking or running. The KNN algorithm will be approached using the sklearn python library.
+
+This program will also be utilizing multiprocessing to ensure that no delays in the real-time calculations occur due to secondary tasks beings completed and allow data to be processed as efficiently as possible. 
+
+![CSSE4011-Project](https://user-images.githubusercontent.com/47955888/169426038-e11b50c9-224e-4a85-b67e-83e3c2ddd3e5.png)
 
 
 # Sensor Integration
-
+Within this project the sensors being used are the accelerometer and gyroscope, which are natively installed within the Thingy52. These sensors have been chosen as the acceleration and relative rotation of the device are the only data pieces necessary to complete this task.
+Therefore, throughout the project only two sensors are being utilized for the classification identification.
 
 # Wireless Network Communication
 
