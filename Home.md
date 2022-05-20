@@ -7,4 +7,4 @@ The team members involved in this project include:
     Brandon Lawler - 45310184
     Chun-Wei (James) Tang - 45183388
 
-For more information please read the project outline
+For more information please read the project overview
